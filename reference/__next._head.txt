@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[92452,["/propozice-egas-next/_next/static/chunks/00yfntkgdu50r.js"],"ViewportBoundary"]
+3:I[92452,["/propozice-egas-next/_next/static/chunks/00yfntkgdu50r.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ISMM & EGAS, s.r.o. — kovovýroba pro železnici a strojírenství"}],["$","meta","1",{"name":"description","content":"ISMM & EGAS, s.r.o. (IČO 47155655) — od roku 1992 v Pustějově. CNC a konvenční obrábění, svařování, výroba dílů pro železniční vozy, zemědělství a automotive. Specializace: zámky, podstavné desky dveřních systémů, nouzové odjišťování."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"u3ZUozVHXXVsxXgsAXRz9"}
